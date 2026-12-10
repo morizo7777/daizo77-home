@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/morizo7777/daizo77-home#readme",
   "dependencies": {
-    "zenn-cli": "^0.5.18"
+    "zenn-cli": "^0.5.19"
   }
 }
